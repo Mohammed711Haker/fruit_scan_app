@@ -1,0 +1,642 @@
+{
+  "Pisang": {
+    "emoji": "🍌",
+    "kategori": "Buah Tropis Lokal 🌴",
+    "kalori": "89 kkal",
+    "karbohidrat": "23g",
+    "protein": "1.1g",
+    "lemak": "0.3g",
+    "serat": "2.6g",
+    "vitamin": "B6, C",
+    "mineral": "Kalium, Magnesium",
+    "manfaat": [
+      "Sumber energi cepat dan tahan lama",
+      "Menjaga kesehatan jantung berkat kandungan kalium tinggi",
+      "Melancarkan pencernaan dengan serat alaminya",
+      "Meningkatkan mood karena mengandung triptofan penghasil serotonin",
+      "Mendukung kesehatan otot dan mencegah kram setelah olahraga"
+    ],
+    "waktu_makan": "Terbaik dikonsumsi pagi hari sebagai sarapan atau 30 menit sebelum olahraga. Hindari makan pisang saat perut kosong di malam hari.",
+    "olahan": [
+      "Smoothie pisang + susu rendah lemak",
+      "Pisang bakar dengan taburan kayu manis",
+      "Oatmeal topping pisang dan madu",
+      "Pancake pisang tanpa tepung terigu"
+    ],
+    "cocok_untuk": [
+      "Atlet dan orang yang aktif berolahraga",
+      "Anak-anak yang membutuhkan energi belajar",
+      "Penderita hipertensi (kaya kalium)",
+      "Ibu hamil (sumber folat alami)"
+    ],
+    "cara_simpan": "Simpan di suhu ruang sampai matang. Setelah matang bisa dimasukkan kulkas 3-5 hari. Bisa dibekukan (tanpa kulit) untuk bahan smoothie."
+  },
+  "Mangga": {
+    "emoji": "🥭",
+    "kategori": "Buah Tropis Lokal 🌴",
+    "kalori": "60 kkal",
+    "karbohidrat": "15g",
+    "protein": "0.8g",
+    "lemak": "0.4g",
+    "serat": "1.6g",
+    "vitamin": "A, C, B6",
+    "mineral": "Kalium, Folat",
+    "manfaat": [
+      "Meningkatkan sistem imun berkat Vitamin C tinggi",
+      "Menjaga kesehatan dan ketajaman penglihatan",
+      "Menyehatkan kulit dan mencegah penuaan dini",
+      "Membantu pencernaan dengan enzim amilase alami",
+      "Menurunkan risiko kanker dengan antioksidan beta-karoten"
+    ],
+    "waktu_makan": "Paling baik dikonsumsi pagi atau siang hari. Hindari makan mangga terlalu banyak di malam hari karena kandungan gula alaminya cukup tinggi.",
+    "olahan": [
+      "Jus mangga murni tanpa gula tambahan",
+      "Salad buah dengan potongan mangga segar",
+      "Smoothie mangga + yogurt plain",
+      "Mangga segar sebagai topping oatmeal"
+    ],
+    "cocok_untuk": [
+      "Orang dengan masalah penglihatan",
+      "Penderita kulit kusam atau jerawat",
+      "Orang yang ingin meningkatkan imunitas",
+      "Ibu hamil (kaya folat dan vitamin A)"
+    ],
+    "cara_simpan": "Simpan mangga mentah di suhu ruang hingga matang. Setelah matang simpan di kulkas dan habiskan dalam 3-5 hari. Bisa dipotong dan dibekukan untuk jus."
+  },
+  "Pepaya": {
+    "emoji": "🧡",
+    "kategori": "Buah Tropis Lokal 🌴",
+    "kalori": "43 kkal",
+    "karbohidrat": "11g",
+    "protein": "0.5g",
+    "lemak": "0.3g",
+    "serat": "1.7g",
+    "vitamin": "A, C, E",
+    "mineral": "Kalium, Kalsium",
+    "manfaat": [
+      "Melancarkan pencernaan berkat enzim papain yang unik",
+      "Mencegah sembelit dengan kandungan serat larut",
+      "Meningkatkan kesehatan kulit dan mengurangi tanda penuaan",
+      "Mengurangi peradangan dan nyeri sendi",
+      "Menurunkan kolesterol jahat (LDL) secara alami"
+    ],
+    "waktu_makan": "Sangat baik dimakan saat sarapan atau sebelum makan besar untuk membantu pencernaan. Bisa juga dijadikan camilan sore hari.",
+    "olahan": [
+      "Jus pepaya + jeruk nipis",
+      "Rujak pepaya muda (rendah kalori)",
+      "Salad pepaya segar dengan perasan lemon",
+      "Smoothie pepaya + susu rendah lemak"
+    ],
+    "cocok_untuk": [
+      "Orang yang sering sembelit atau gangguan pencernaan",
+      "Lansia yang butuh nutrisi mudah dicerna",
+      "Orang yang sedang diet rendah kalori",
+      "Penderita kolesterol tinggi"
+    ],
+    "cara_simpan": "Pepaya mentah simpan di suhu ruang. Setelah matang (kulit oranye) segera masuk kulkas dan habiskan 3-4 hari. Jangan simpan pepaya yang sudah dipotong lebih dari 2 hari di kulkas."
+  },
+  "Nanas": {
+    "emoji": "🍍",
+    "kategori": "Buah Tropis Lokal 🌴",
+    "kalori": "50 kkal",
+    "karbohidrat": "13g",
+    "protein": "0.5g",
+    "lemak": "0.1g",
+    "serat": "1.4g",
+    "vitamin": "C, B1, B6",
+    "mineral": "Mangan, Tembaga",
+    "manfaat": [
+      "Anti-inflamasi kuat berkat enzim bromelain yang langka",
+      "Membantu pencernaan protein dengan lebih efisien",
+      "Mempercepat pemulihan cedera dan operasi",
+      "Meningkatkan kekebalan tubuh dengan Vitamin C tinggi",
+      "Menjaga kesehatan tulang dan gigi dengan mangan"
+    ],
+    "waktu_makan": "Terbaik dimakan setelah makan besar untuk membantu mencerna protein. Hindari makan nanas saat perut kosong karena bisa menyebabkan iritasi lambung.",
+    "olahan": [
+      "Jus nanas murni tanpa gula",
+      "Salad buah dengan nanas potong",
+      "Smoothie nanas + jahe + kunyit (antiinflamasi)",
+      "Nanas panggang dengan kayu manis"
+    ],
+    "cocok_untuk": [
+      "Orang yang habis operasi atau cedera (bromelain bantu pemulihan)",
+      "Penderita nyeri sendi dan arthritis",
+      "Orang yang butuh boost imunitas",
+      "Orang yang sering makan daging (bantu cerna protein)"
+    ],
+    "cara_simpan": "Nanas utuh simpan di suhu ruang 1-2 hari atau kulkas hingga 5 hari. Setelah dipotong masukkan wadah tertutup di kulkas, habiskan dalam 3 hari."
+  },
+  "Kelapa": {
+    "emoji": "🥥",
+    "kategori": "Buah Tropis Lokal 🌴",
+    "kalori": "354 kkal",
+    "karbohidrat": "15g",
+    "protein": "3.3g",
+    "lemak": "33g",
+    "serat": "9g",
+    "vitamin": "B1, B3, B6",
+    "mineral": "Mangan, Tembaga, Selenium",
+    "manfaat": [
+      "Menghidrasi tubuh secara optimal berkat elektrolit alami air kelapa",
+      "Sumber lemak sehat MCT yang mudah dicerna dan cepat jadi energi",
+      "Menjaga kesehatan kulit dan rambut dari dalam",
+      "Antibakteri alami berkat asam laurat",
+      "Mendukung fungsi tiroid dan metabolisme"
+    ],
+    "waktu_makan": "Air kelapa sangat baik diminum pagi hari atau setelah olahraga untuk rehidrasi. Daging kelapa tua sebaiknya dikonsumsi siang hari karena kalorinya tinggi.",
+    "olahan": [
+      "Air kelapa muda diminum langsung",
+      "Smoothie dengan santan kelapa light",
+      "Granola dengan serpihan kelapa panggang",
+      "Oatmeal dengan susu kelapa tanpa gula"
+    ],
+    "cocok_untuk": [
+      "Atlet yang butuh rehidrasi cepat",
+      "Penderita diare atau dehidrasi",
+      "Orang yang menjalankan diet rendah karbohidrat",
+      "Ibu menyusui (meningkatkan kualitas ASI)"
+    ],
+    "cara_simpan": "Kelapa muda simpan di kulkas dan minum dalam 24 jam setelah dibuka. Daging kelapa parut bisa dibekukan hingga 6 bulan. Santan segar habiskan dalam 2 hari."
+  },
+  "Jambu Biji": {
+    "emoji": "🍈",
+    "kategori": "Buah Tropis Lokal 🌴",
+    "kalori": "68 kkal",
+    "karbohidrat": "14g",
+    "protein": "2.6g",
+    "lemak": "1g",
+    "serat": "5.4g",
+    "vitamin": "C (tinggi!), A, B3",
+    "mineral": "Kalium, Magnesium",
+    "manfaat": [
+      "Mengandung Vitamin C 4x lebih banyak dari jeruk per 100g",
+      "Menurunkan gula darah pada penderita diabetes tipe 2",
+      "Menjaga kesehatan jantung dan menurunkan tekanan darah",
+      "Meredakan nyeri menstruasi secara alami",
+      "Memperkuat sistem imun lebih dari suplemen Vitamin C"
+    ],
+    "waktu_makan": "Bisa dimakan kapan saja. Sangat baik dikonsumsi pagi hari atau sebagai camilan sore. Penderita diabetes sebaiknya makan setelah makan besar.",
+    "olahan": [
+      "Jus jambu biji murni tanpa gula",
+      "Rujak jambu biji muda",
+      "Smoothie jambu + nanas + jeruk",
+      "Dimakan langsung dengan taburan garam halus"
+    ],
+    "cocok_untuk": [
+      "Penderita flu dan infeksi untuk tingkatkan imun",
+      "Penderita diabetes (turunkan gula darah)",
+      "Wanita yang mengalami nyeri haid",
+      "Orang yang butuh boost Vitamin C alami"
+    ],
+    "cara_simpan": "Simpan di suhu ruang jika belum matang. Setelah matang masukkan kulkas dan habiskan dalam 3-4 hari. Jangan cuci sebelum disimpan."
+  },
+  "Salak": {
+    "emoji": "🐍",
+    "kategori": "Buah Tropis Lokal 🌴",
+    "kalori": "82 kkal",
+    "karbohidrat": "21g",
+    "protein": "0.8g",
+    "lemak": "0.4g",
+    "serat": "2g",
+    "vitamin": "C, B2",
+    "mineral": "Kalium, Kalsium, Fosfor",
+    "manfaat": [
+      "Menjaga kesehatan dan ketajaman penglihatan berkat beta-karoten",
+      "Meningkatkan daya ingat dan fungsi kognitif otak",
+      "Mengontrol kadar gula darah untuk diabetesi",
+      "Membantu diet karena memberi rasa kenyang lebih lama",
+      "Mendukung kesehatan tulang dengan kalsium dan fosfor"
+    ],
+    "waktu_makan": "Bisa dimakan kapan saja sebagai camilan sehat. Baik dikonsumsi antara waktu makan. Jangan berlebihan (max 5-8 buah) karena bisa sembelit.",
+    "olahan": [
+      "Dimakan langsung segar",
+      "Salak manisan (kurangi gula)",
+      "Campuran salad buah",
+      "Keripik salak panggang (bukan digoreng)"
+    ],
+    "cocok_untuk": [
+      "Pelajar dan pekerja yang butuh konsentrasi tinggi",
+      "Orang yang ingin menjaga berat badan",
+      "Penderita diabetes ringan",
+      "Lansia yang butuh jaga kesehatan mata"
+    ],
+    "cara_simpan": "Simpan di suhu ruang hingga 1 minggu atau di kulkas hingga 2 minggu. Jangan cuci sebelum disimpan. Kulit yang mulai retak tandanya terlalu matang."
+  },
+  "Rambutan": {
+    "emoji": "🔴",
+    "kategori": "Buah Tropis Lokal 🌴",
+    "kalori": "68 kkal",
+    "karbohidrat": "16g",
+    "protein": "0.9g",
+    "lemak": "0.2g",
+    "serat": "0.9g",
+    "vitamin": "C, B3",
+    "mineral": "Mangan, Tembaga, Kalium",
+    "manfaat": [
+      "Kaya antioksidan untuk melawan radikal bebas",
+      "Mendukung kesehatan tulang dengan mineral lengkap",
+      "Menjaga kesehatan rambut dan kulit kepala",
+      "Meningkatkan penyerapan zat besi dari makanan lain",
+      "Membantu pembuangan racun dari tubuh (detoks alami)"
+    ],
+    "waktu_makan": "Terbaik dimakan saat segar sebagai camilan. Bisa dimakan kapan saja, tapi batasi 10-15 buah per hari karena cukup manis.",
+    "olahan": [
+      "Dimakan langsung segar",
+      "Campuran salad buah tropis",
+      "Jus rambutan murni",
+      "Es buah rambutan"
+    ],
+    "cocok_untuk": [
+      "Orang yang kekurangan zat besi (anemia ringan)",
+      "Orang yang ingin menjaga kesehatan kulit dan rambut",
+      "Anak-anak sebagai camilan sehat",
+      "Orang yang butuh antioksidan tinggi"
+    ],
+    "cara_simpan": "Simpan di kulkas dan habiskan dalam 1-2 minggu. Jangan ditumpuk terlalu banyak. Rambutan yang kulitnya mulai menghitam segera dimakan."
+  },
+  "Apel": {
+    "emoji": "🍎",
+    "kategori": "Buah Impor Umum 🌍",
+    "kalori": "52 kkal",
+    "karbohidrat": "14g",
+    "protein": "0.3g",
+    "lemak": "0.2g",
+    "serat": "2.4g",
+    "vitamin": "C, K, B6",
+    "mineral": "Kalium, Mangan",
+    "manfaat": [
+      "Menurunkan risiko diabetes tipe 2 dengan serat pektin",
+      "Menjaga kesehatan jantung dan menurunkan kolesterol",
+      "Mendukung kesehatan usus dengan prebiotik alami",
+      "Menguatkan sistem imun dengan antioksidan quercetin",
+      "Menyegarkan napas dan menjaga kesehatan gigi"
+    ],
+    "waktu_makan": "Sangat baik sebagai camilan pagi atau sore. Makan apel 30 menit sebelum makan besar bisa mengurangi nafsu makan berlebih. Baik dimakan beserta kulitnya.",
+    "olahan": [
+      "Dimakan langsung dengan kulitnya",
+      "Apple smoothie + kayu manis",
+      "Salad apel + walnut + yogurt",
+      "Apel panggang dengan madu dan oat"
+    ],
+    "cocok_untuk": [
+      "Orang yang sedang diet penurunan berat badan",
+      "Penderita kolesterol dan jantung",
+      "Penderita diabetes (indeks glikemik rendah)",
+      "Orang yang butuh menjaga kesehatan usus"
+    ],
+    "cara_simpan": "Simpan di kulkas hingga 4-6 minggu, jauh dari buah lain (apel melepas etilen yang percepat pematangan). Potong apel rendam air lemon agar tidak kecokelatan."
+  },
+  "Alpukat": {
+    "emoji": "🥑",
+    "kategori": "Buah Impor Umum 🌍",
+    "kalori": "160 kkal",
+    "karbohidrat": "9g",
+    "protein": "2g",
+    "lemak": "15g",
+    "serat": "7g",
+    "vitamin": "K, E, C, B5, B6",
+    "mineral": "Kalium, Magnesium",
+    "manfaat": [
+      "Sumber lemak sehat omega-9 yang baik untuk jantung",
+      "Meningkatkan penyerapan nutrisi dari makanan lain",
+      "Menjaga kesehatan otak dan mencegah demensia",
+      "Menurunkan kolesterol jahat (LDL) dan meningkatkan HDL",
+      "Menjaga kesehatan mata dengan lutein dan zeaxanthin"
+    ],
+    "waktu_makan": "Bisa dimakan kapan saja. Baik di pagi hari sebagai sarapan bergizi atau siang hari. Porsi ideal adalah setengah alpukat per makan karena kalorinya cukup tinggi.",
+    "olahan": [
+      "Alpukat segar dengan air jeruk nipis",
+      "Smoothie alpukat + susu rendah lemak + madu",
+      "Salad alpukat + tomat + bawang",
+      "Alpukat di atas toast gandum"
+    ],
+    "cocok_untuk": [
+      "Orang yang menjalani diet sehat berbasis lemak baik",
+      "Penderita kolesterol dan penyakit jantung",
+      "Ibu hamil (kaya folat dan lemak baik untuk janin)",
+      "Orang yang butuh menjaga berat badan sehat"
+    ],
+    "cara_simpan": "Alpukat mentah simpan di suhu ruang. Setelah matang masuk kulkas 2-3 hari. Alpukat yang sudah dipotong simpan dengan biji dan tutup dengan wrap, habiskan keesokan harinya."
+  },
+  "Kiwi": {
+    "emoji": "🥝",
+    "kategori": "Buah Impor Umum 🌍",
+    "kalori": "61 kkal",
+    "karbohidrat": "15g",
+    "protein": "1.1g",
+    "lemak": "0.5g",
+    "serat": "3g",
+    "vitamin": "C, K, E",
+    "mineral": "Kalium, Folat",
+    "manfaat": [
+      "Meningkatkan kualitas tidur secara signifikan jika dimakan malam hari",
+      "Mengandung Vitamin C 2x lebih banyak dari jeruk",
+      "Menjaga kesehatan jantung dan menurunkan tekanan darah",
+      "Mencegah pembekuan darah yang tidak normal",
+      "Mendukung kesehatan mata dengan antioksidan lutein"
+    ],
+    "waktu_makan": "Uniknya, makan 2 kiwi 1 jam sebelum tidur terbukti meningkatkan kualitas tidur. Juga baik dimakan pagi hari untuk vitamin C.",
+    "olahan": [
+      "Dimakan langsung dibelah dua dan sendok",
+      "Smoothie kiwi + pisang + bayam",
+      "Salad buah dengan kiwi",
+      "Jus kiwi murni"
+    ],
+    "cocok_untuk": [
+      "Orang yang punya masalah tidur (insomnia)",
+      "Orang yang butuh boost Vitamin C tinggi",
+      "Penderita hipertensi dan penyakit jantung",
+      "Orang hamil (kaya folat)"
+    ],
+    "cara_simpan": "Kiwi mentah simpan di suhu ruang hingga matang. Setelah matang simpan di kulkas hingga 2 minggu. Jauhkan dari apel dan pisang yang melepas etilen."
+  },
+  "Persik": {
+    "emoji": "🍑",
+    "kategori": "Buah Impor Umum 🌍",
+    "kalori": "39 kkal",
+    "karbohidrat": "10g",
+    "protein": "0.9g",
+    "lemak": "0.3g",
+    "serat": "1.5g",
+    "vitamin": "A, C, E, K",
+    "mineral": "Kalium, Fluoride",
+    "manfaat": [
+      "Menjaga kelembapan dan elastisitas kulit dari dalam",
+      "Melindungi kesehatan mata dengan beta-karoten",
+      "Mendukung sistem imun dengan kombinasi vitamin A, C, E",
+      "Menjaga kesehatan gigi dan tulang dengan fluoride",
+      "Rendah kalori, cocok untuk program penurunan berat badan"
+    ],
+    "waktu_makan": "Bisa dimakan kapan saja sebagai camilan rendah kalori. Baik dikonsumsi pagi atau siang hari. Hindari terlalu banyak di malam hari.",
+    "olahan": [
+      "Dimakan segar langsung",
+      "Smoothie persik + yogurt plain",
+      "Salad persik + keju rendah lemak",
+      "Persik panggang dengan kayu manis"
+    ],
+    "cocok_untuk": [
+      "Orang yang sedang diet penurunan berat badan",
+      "Orang yang ingin menjaga kesehatan kulit",
+      "Anak-anak dan lansia (mudah dicerna)",
+      "Orang yang butuh asupan vitamin beragam"
+    ],
+    "cara_simpan": "Persik mentah simpan di suhu ruang hingga matang. Setelah matang simpan di kulkas 3-5 hari. Jangan ditumpuk karena mudah memar."
+  },
+  "Jeruk": {
+    "emoji": "🍊",
+    "kategori": "Buah Jeruk-jerukan 🍊",
+    "kalori": "47 kkal",
+    "karbohidrat": "12g",
+    "protein": "0.9g",
+    "lemak": "0.1g",
+    "serat": "2.4g",
+    "vitamin": "C (tinggi!), B1, A",
+    "mineral": "Kalium, Kalsium",
+    "manfaat": [
+      "Meningkatkan sistem imun dengan Vitamin C tinggi",
+      "Mencegah anemia dengan meningkatkan penyerapan zat besi",
+      "Menjaga kesehatan kulit dan mempercepat penyembuhan luka",
+      "Menurunkan risiko batu ginjal dengan sitrat alami",
+      "Melindungi kesehatan jantung dan pembuluh darah"
+    ],
+    "waktu_makan": "Terbaik dimakan pagi hari atau sebagai camilan di antara makan. Hindari minum jus jeruk saat perut kosong karena asam lambungnya bisa naik.",
+    "olahan": [
+      "Dimakan langsung atau dijus tanpa gula",
+      "Infused water jeruk + mint",
+      "Salad jeruk + selada + walnuts",
+      "Smoothie jeruk + wortel + jahe"
+    ],
+    "cocok_untuk": [
+      "Orang yang sering sakit flu atau infeksi",
+      "Penderita anemia yang butuh penyerapan zat besi",
+      "Orang yang ingin menjaga kesehatan kulit",
+      "Penderita batu ginjal (jenis oksalat)"
+    ],
+    "cara_simpan": "Simpan di suhu ruang hingga 1 minggu atau di kulkas hingga 1 bulan. Jus jeruk segar habiskan dalam 3 hari di kulkas."
+  },
+  "Lemon": {
+    "emoji": "🍋",
+    "kategori": "Buah Jeruk-jerukan 🍊",
+    "kalori": "29 kkal",
+    "karbohidrat": "9g",
+    "protein": "1.1g",
+    "lemak": "0.3g",
+    "serat": "2.8g",
+    "vitamin": "C, B6, B1",
+    "mineral": "Kalium, Kalsium",
+    "manfaat": [
+      "Mendukung proses detoksifikasi hati secara alami",
+      "Meningkatkan penyerapan zat besi dari makanan nabati",
+      "Menjaga keseimbangan pH tubuh meski rasanya asam",
+      "Membantu penurunan berat badan dengan meningkatkan metabolisme",
+      "Menyehatkan kulit dan mengurangi bintik hitam"
+    ],
+    "waktu_makan": "Air lemon hangat di pagi hari sebelum sarapan sangat dianjurkan untuk detoks. Jangan minum lemon murni tanpa diencerkan karena bisa merusak email gigi.",
+    "olahan": [
+      "Air lemon hangat + madu pagi hari",
+      "Infused water lemon + timun",
+      "Dressing salad perasan lemon + minyak zaitun",
+      "Campuran jus buah lain untuk tambah vitamin C"
+    ],
+    "cocok_untuk": [
+      "Orang yang ingin detoks dan membersihkan pencernaan",
+      "Orang yang sedang diet (tingkatkan metabolisme)",
+      "Penderita anemia (bantu serap zat besi)",
+      "Orang yang ingin mencerahkan kulit"
+    ],
+    "cara_simpan": "Simpan di suhu ruang hingga 1 minggu atau di kulkas hingga 1 bulan. Lemon yang sudah dipotong bungkus rapat dengan plastik wrap di kulkas."
+  },
+  "Manggis": {
+    "emoji": "🟣",
+    "kategori": "Buah Jeruk-jerukan 🍊",
+    "kalori": "73 kkal",
+    "karbohidrat": "18g",
+    "protein": "0.4g",
+    "lemak": "0.6g",
+    "serat": "1.8g",
+    "vitamin": "C, B1, B2",
+    "mineral": "Mangan, Tembaga",
+    "manfaat": [
+      "Mengandung xanthone, antioksidan terkuat yang ditemukan di alam",
+      "Anti-inflamasi dan anti-kanker yang kuat",
+      "Meningkatkan sistem imun secara signifikan",
+      "Menjaga kesehatan kulit dan memperlambat penuaan",
+      "Membantu menurunkan berat badan dengan menekan nafsu makan"
+    ],
+    "waktu_makan": "Bisa dimakan kapan saja. Terbaik dikonsumsi antara waktu makan sebagai camilan. Maksimal 3-5 buah per hari karena kaya senyawa aktif.",
+    "olahan": [
+      "Dimakan segar langsung",
+      "Jus manggis murni (nilai xanthone tetap terjaga)",
+      "Salad buah dengan manggis segar",
+      "Smoothie manggis + pisang"
+    ],
+    "cocok_untuk": [
+      "Orang yang ingin mencegah dan melawan kanker",
+      "Orang dengan peradangan kronis (arthritis, dll)",
+      "Orang yang ingin menjaga kesehatan kulit",
+      "Semua orang yang ingin tingkatkan imunitas"
+    ],
+    "cara_simpan": "Simpan di suhu ruang 3-5 hari atau di kulkas hingga 2 minggu. Kulit manggis yang masih keras dan belum merekah artinya belum siap dimakan."
+  },
+  "Stroberi": {
+    "emoji": "🍓",
+    "kategori": "Buah Beri & Anggur 🍓",
+    "kalori": "32 kkal",
+    "karbohidrat": "8g",
+    "protein": "0.7g",
+    "lemak": "0.3g",
+    "serat": "2g",
+    "vitamin": "C, K, B9",
+    "mineral": "Mangan, Kalium",
+    "manfaat": [
+      "Mengandung antioksidan anthocyanin yang kuat melawan radikal bebas",
+      "Menjaga kesehatan jantung dan menurunkan tekanan darah",
+      "Memutihkan dan menyehatkan gigi secara alami",
+      "Meningkatkan sensitivitas insulin untuk penderita diabetes",
+      "Mendukung kesehatan otak dan memori"
+    ],
+    "waktu_makan": "Bisa dimakan kapan saja. Sangat baik sebagai camilan pagi atau sore. Bisa dimakan sebelum makan untuk kurangi lonjakan gula darah.",
+    "olahan": [
+      "Dimakan langsung segar",
+      "Smoothie stroberi + pisang + susu almond",
+      "Salad stroberi + bayam + almond",
+      "Yogurt dengan topping stroberi segar"
+    ],
+    "cocok_untuk": [
+      "Penderita diabetes (rendah gula, tinggi serat)",
+      "Orang yang ingin menjaga kesehatan jantung",
+      "Orang yang peduli kesehatan gigi",
+      "Orang yang sedang diet rendah kalori"
+    ],
+    "cara_simpan": "Jangan cuci sebelum disimpan. Simpan di kulkas dalam wadah berlubang/terbuka, habiskan dalam 3-5 hari. Bisa dibekukan untuk smoothie hingga 2 bulan."
+  },
+  "Anggur": {
+    "emoji": "🍇",
+    "kategori": "Buah Beri & Anggur 🍓",
+    "kalori": "67 kkal",
+    "karbohidrat": "17g",
+    "protein": "0.6g",
+    "lemak": "0.4g",
+    "serat": "0.9g",
+    "vitamin": "C, K, B1, B6",
+    "mineral": "Kalium, Tembaga",
+    "manfaat": [
+      "Mengandung resveratrol, senyawa anti-penuaan paling terkenal",
+      "Menjaga kesehatan jantung dan mencegah aterosklerosis",
+      "Melindungi sel otak dan mencegah penyakit alzheimer",
+      "Anti-kanker yang terbukti secara ilmiah",
+      "Menjaga kesehatan mata dengan anthocyanin"
+    ],
+    "waktu_makan": "Bisa dimakan kapan saja sebagai camilan. Terbaik dimakan siang hari. Batasi konsumsi karena kandungan gulanya cukup tinggi (max 1 cangkir per hari).",
+    "olahan": [
+      "Dimakan langsung segar beserta kulitnya",
+      "Jus anggur murni tanpa gula",
+      "Salad buah dengan anggur",
+      "Beku anggur (frozen grapes) sebagai camilan segar"
+    ],
+    "cocok_untuk": [
+      "Orang yang peduli kesehatan jantung dan anti-penuaan",
+      "Orang dengan risiko alzheimer atau penurunan kognitif",
+      "Penderita penyakit jantung (konsultasi dulu)",
+      "Orang yang aktif dan butuh antioksidan tinggi"
+    ],
+    "cara_simpan": "Simpan di kulkas tanpa dicuci hingga 1-2 minggu. Cuci hanya saat akan dimakan. Bisa dibekukan hingga 1 tahun untuk camilan beku."
+  },
+  "Kurma": {
+    "emoji": "🟤",
+    "kategori": "Buah Beri & Anggur 🍓",
+    "kalori": "277 kkal",
+    "karbohidrat": "75g",
+    "protein": "1.8g",
+    "lemak": "0.2g",
+    "serat": "6.7g",
+    "vitamin": "B6, K, B3",
+    "mineral": "Kalium, Magnesium, Zat Besi",
+    "manfaat": [
+      "Sumber energi instan alami yang tahan lama",
+      "Mencegah dan mengatasi anemia dengan zat besi tinggi",
+      "Mendukung persalinan yang lebih mudah (terbukti secara ilmiah)",
+      "Menjaga kesehatan tulang dengan kalsium dan magnesium",
+      "Melancarkan pencernaan dan mencegah sembelit"
+    ],
+    "waktu_makan": "Sangat baik dimakan saat berbuka puasa karena naikkan gula darah secara bertahap. Baik juga sebelum olahraga untuk energi. Batasi 3-5 butir per hari karena kalori tinggi.",
+    "olahan": [
+      "Dimakan langsung 3-5 butir",
+      "Smoothie kurma + susu + pisang (energy drink alami)",
+      "Campuran granola atau oatmeal",
+      "Date balls: kurma + kacang (camilan sehat)"
+    ],
+    "cocok_untuk": [
+      "Penderita anemia (kaya zat besi)",
+      "Ibu hamil terutama trimester akhir",
+      "Atlet dan orang yang butuh energi tinggi",
+      "Orang yang menjalankan ibadah puasa"
+    ],
+    "cara_simpan": "Simpan di wadah tertutup di kulkas hingga 6 bulan atau di freezer hingga 1 tahun. Kurma segar (belum dikeringkan) habiskan dalam 2 minggu."
+  },
+  "Buah Naga": {
+    "emoji": "🐉",
+    "kategori": "Buah Eksotis 🐉",
+    "kalori": "60 kkal",
+    "karbohidrat": "13g",
+    "protein": "1.2g",
+    "lemak": "0g",
+    "serat": "3g",
+    "vitamin": "C, B1, B2, B3",
+    "mineral": "Zat Besi, Kalsium, Fosfor",
+    "manfaat": [
+      "Kaya prebiotik untuk mendukung pertumbuhan bakteri baik di usus",
+      "Membantu penyerapan zat besi dengan vitamin C tinggi",
+      "Menjaga kadar gula darah tetap stabil",
+      "Meningkatkan produksi sel darah merah",
+      "Memperkuat sistem imun dan melawan infeksi"
+    ],
+    "waktu_makan": "Bisa dimakan kapan saja. Sangat baik sebagai camilan pagi atau sore. Baik dikonsumsi bersama sumber zat besi lain untuk tingkatkan penyerapan.",
+    "olahan": [
+      "Dimakan langsung dibelah dua",
+      "Smoothie buah naga + mangga",
+      "Jus buah naga murni",
+      "Salad buah berwarna dengan buah naga"
+    ],
+    "cocok_untuk": [
+      "Penderita anemia yang butuh boost zat besi",
+      "Orang dengan masalah pencernaan (kaya prebiotik)",
+      "Penderita diabetes (stabilkan gula darah)",
+      "Orang yang aktif dan butuh energi"
+    ],
+    "cara_simpan": "Simpan di kulkas hingga 2 minggu jika masih utuh. Setelah dipotong tutup rapat dan habiskan dalam 3 hari. Bisa dibekukan untuk smoothie."
+  },
+  "Semangka": {
+    "emoji": "🍉",
+    "kategori": "Buah Eksotis 🐉",
+    "kalori": "30 kkal",
+    "karbohidrat": "8g",
+    "protein": "0.6g",
+    "lemak": "0.2g",
+    "serat": "0.4g",
+    "vitamin": "A, C, B5",
+    "mineral": "Kalium, Magnesium",
+    "manfaat": [
+      "Menghidrasi tubuh secara optimal karena 92% kandungannya adalah air",
+      "Mengandung lycopene terbanyak di antara semua buah, anti-kanker kuat",
+      "Meningkatkan performa olahraga dan pemulihan otot",
+      "Menjaga kesehatan jantung dan menurunkan tekanan darah",
+      "Membantu menurunkan berat badan karena sangat rendah kalori"
+    ],
+    "waktu_makan": "Sangat baik dimakan setelah olahraga untuk rehidrasi. Bisa dimakan kapan saja. Terbaik dimakan siang hari, hindari terlalu banyak di malam hari.",
+    "olahan": [
+      "Dimakan langsung segar dingin",
+      "Jus semangka murni tanpa gula",
+      "Infused water semangka + mint",
+      "Salad semangka + keju feta + mint (segar!)"
+    ],
+    "cocok_untuk": [
+      "Atlet dan orang yang aktif berolahraga",
+      "Orang yang sedang diet rendah kalori",
+      "Orang yang sering dehidrasi atau di cuaca panas",
+      "Penderita hipertensi (turunkan tekanan darah)"
+    ],
+    "cara_simpan": "Semangka utuh simpan di tempat sejuk hingga 1 minggu atau kulkas. Semangka yang sudah dipotong tutup rapat dengan wrap di kulkas, habiskan dalam 5 hari."
+  }
+}
