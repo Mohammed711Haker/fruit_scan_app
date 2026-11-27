@@ -41,10 +41,6 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
-	<key>NSCameraUsageDescription</key>
-	<string>FruitScan needs camera access to scan fruit photos.</string>
-	<key>NSPhotoLibraryUsageDescription</key>
-	<string>FruitScan needs photo library access to select fruit images.</string>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>

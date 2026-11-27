@@ -1,51 +1,38 @@
-# FruitScan
+# FruitScan 🍎
 
-Flutter app for fruit detection using on-device AI (TensorFlow Lite) and nutritional information.
+Aplikasi Flutter untuk mengenali **20 jenis buah** dari foto atau kamera, lalu menampilkan **informasi gizi**-nya. Model klasifikasi (TensorFlow Lite) berjalan **langsung di perangkat**, tanpa server dan tanpa internet.
 
-## Features
+Dibuat sebagai proyek mata kuliah Kecerdasan Buatan (UIN Salatiga).
 
-- Login / register (local storage)
-- Scan fruit from camera or gallery
-- AI classification (20 fruit types)
-- Nutritional info and health benefits
-- Scan history
-- Web support (Chrome) with TensorFlow.js fallback
+## Fitur
+- Scan buah dari **galeri** atau **kamera langsung**
+- Hasil klasifikasi beserta tingkat keyakinan dan **informasi gizi** (`assets/data/gizi_buah.json`)
+- **Riwayat** pemindaian dan halaman **statistik**
+- Akun lokal: daftar, masuk, dan profil
+- Halaman Tentang, FAQ, Kebijakan Privasi, dan Syarat & Ketentuan
 
-## Supported fruits
+## Buah yang dikenali (20)
+Alpukat, Anggur, Apel, Buah Naga, Jambu Biji, Jeruk, Kelapa, Kiwi, Kurma, Lemon, Mangga, Manggis, Nanas, Pepaya, Persik, Pisang, Rambutan, dan lainnya (daftar lengkap di `assets/data/labels.json`).
 
-Apple, banana, mango, orange, watermelon, strawberry, and 14 more tropical fruits.
+## Teknologi
+Flutter · `tflite_flutter` · `camera` · `image_picker` · `image` · `shared_preferences` · `path_provider`
 
-## Requirements
-
-- Flutter SDK >= 3.0
-- Android SDK (minSdk 24)
-- Chrome (optional, for web)
-
-## Run
-
+## Menjalankan
 ```bash
 flutter pub get
-flutter run
+flutter run        # perangkat Android/iOS atau emulator
 ```
 
-### Android
-
-```bash
-flutter run
-# or
-flutter build apk --release
+## Struktur
+```
+lib/        halaman aplikasi (scan, kamera, hasil, riwayat, statistik, profil, dll.)
+assets/
+  models/   model_buah.tflite
+  data/     labels.json, gizi_buah.json
 ```
 
-### Web (Chrome)
-
-```bash
-flutter run -d chrome
-```
-
-## Project structure
-
-- `lib/scan_page.dart` — image capture and analysis
-- `lib/services/fruit_classifier_io.dart` — TFLite (Android/iOS/Desktop)
-- `lib/services/fruit_classifier_web.dart` — TensorFlow.js (Web)
-- `assets/models/model_buah.tflite` — trained model
-- `assets/data/gizi_buah.json` — nutrition data
+## Batasan (jujur)
+- **Login hanya demo lokal**: akun disimpan di `SharedPreferences` di perangkat dan **kata sandi tersimpan sebagai teks biasa**. Jangan dipakai untuk data nyata; untuk produksi gunakan backend autentikasi dan hashing.
+- **Belum mendukung Web** (kode memakai `dart:io`). Platform yang dituju: Android dan iOS.
+- Akurasi model terbatas pada 20 kelas di atas dan belum dievaluasi secara formal di repo ini.
+- Belum ada tes otomatis yang bermakna.

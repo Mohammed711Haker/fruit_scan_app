@@ -1,9 +1,11 @@
-name: fruitscan_app
+name: fruitscan
 description: Deteksi Buah & Info Kandungan Gizi
- 
+publish_to: 'none'
+version: 1.0.0+1
+
 environment:
   sdk: '>=3.0.0 <4.0.0'
- 
+
 dependencies:
   flutter:
     sdk: flutter
@@ -12,17 +14,17 @@ dependencies:
   image_picker: ^1.0.7
   image: ^4.1.7
   shared_preferences: ^2.2.2
- 
-# ← INI yang kurang kemarin! Wajib ada untuk widget_test.dart
+  path_provider: ^2.1.2
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^3.0.0
- 
+
 flutter:
   uses-material-design: true
   assets:
     - assets/models/model_buah.tflite
     - assets/data/labels.json
     - assets/data/gizi_buah.json
- 
+    - assets/images/logo.png

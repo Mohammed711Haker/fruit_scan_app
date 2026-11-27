@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'auth_page.dart';
+import 'login_page.dart';
 import 'main_nav.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  final prefs = await SharedPreferences.getInstance();
+  final prefs      = await SharedPreferences.getInstance();
   final isLoggedIn = prefs.getBool('is_logged_in') ?? false;
   runApp(FruitScanApp(isLoggedIn: isLoggedIn));
 }
@@ -30,17 +30,8 @@ class FruitScanApp extends StatelessWidget {
           elevation: 0,
           centerTitle: true,
         ),
-        elevatedButtonTheme: ElevatedButtonThemeData(
-          style: ElevatedButton.styleFrom(
-            backgroundColor: const Color(0xFF00A86B),
-            foregroundColor: Colors.white,
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(12),
-            ),
-          ),
-        ),
       ),
-      home: isLoggedIn ? const MainNav() : const AuthPage(),
+      home: isLoggedIn ? const MainNav() : const LoginPage(),
     );
   }
 }
